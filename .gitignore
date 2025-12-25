@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Model files (large - use Git LFS or exclude)
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.pkl
+
+# Checkpoints (typically large)
+checkpoint-*/
+
+# Training artifacts
+optimizer.pt
+scheduler.pt
+rng_state.pth
+training_args.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+wandb/
+tensorboard/
+
+# Data
+data/
+datasets/
+*.csv
+*.jsonl
+*.parquet
+
